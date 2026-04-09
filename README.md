@@ -1,4 +1,4 @@
-https://developer-blogs.nvidia.com/wp-content/uploads/2020/04/tensorrt-logo.png
+![TensorRT Logo](https://developer-blogs.nvidia.com/wp-content/uploads/2020/04/tensorrt-logo.png)
 
 # NVIDIA TensorRT Model Comparison Project: Technical Deep Dive
 
